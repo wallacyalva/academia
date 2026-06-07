@@ -17,7 +17,6 @@ return new class extends Migration {
             // SQL: movement_id INTEGER NOT NULL
             $table->unsignedBigInteger('movement_id');
 
-            // Campos de especificação do exercício prático
             // SQL: sets INTEGER NOT NULL
             $table->integer('sets');
 
@@ -30,8 +29,8 @@ return new class extends Migration {
             // SQL: rest_time INTEGER NOT NULL
             $table->integer('rest_time');
 
-            // SQL: execution_order INTEGER NOT NULL
-            $table->integer('execution_order');
+            // SQL: order INTEGER NOT NULL
+            $table->integer('order');
 
             // SQL: `created_at` timestamp NULL, `updated_at` timestamp NULL
             $table->timestamps();

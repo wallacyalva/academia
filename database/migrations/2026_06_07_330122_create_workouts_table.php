@@ -14,14 +14,14 @@ return new class extends Migration {
             // SQL: user_id INTEGER NOT NULL
             $table->unsignedBigInteger('user_id');
 
-            // SQL: program_name VARCHAR(255) NOT NULL
-            $table->string('program_name');
+            // SQL: name VARCHAR(255) NOT NULL
+            $table->string('name');
 
             // SQL: start_date DATE NOT NULL
-            $table->date('start_date');
+            $table->date('start');
 
             // SQL: is_active TINYINT(1) NOT NULL DEFAULT 1
-            $table->boolean('is_active')->default(true);
+            $table->boolean('active')->default(true);
 
             // SQL: `created_at` timestamp NULL, `updated_at` timestamp NULL
             $table->timestamps();

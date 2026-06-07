@@ -14,8 +14,8 @@ return new class extends Migration {
             // SQL: name VARCHAR(255) NOT NULL
             $table->string('name');
 
-            // SQL: target_muscle VARCHAR(255) NOT NULL
-            $table->string('target_muscle');
+            // SQL: muscle_id BIGINT UNSIGNED NOT NULL
+            $table->unsignedBigInteger('muscle_id');
 
             // SQL: machine_id INTEGER NULL
             $table->unsignedBigInteger('machine_id')->nullable();
@@ -23,11 +23,16 @@ return new class extends Migration {
             // SQL: `created_at` timestamp NULL, `updated_at` timestamp NULL
             $table->timestamps();
 
+            // SQL: CONSTRAINT fk_movements_muscles FOREIGN KEY (muscle_id) REFERENCES muscles (id)
+            $table->foreign('muscle_id', 'fk_movements_muscles')
+                  ->references('id')
+                  ->on('muscles');
+
             // SQL: CONSTRAINT fk_movements_machines FOREIGN KEY (machine_id) REFERENCES machines (id)
             $table->foreign('machine_id', 'fk_movements_machines')
                   ->references('id')
                   ->on('machines')
-                  ->onDelete('set null'); // Se a máquina for apagada do sistema, o movimento não some, só perde a referência
+                  ->onDelete('set null');
 
         // SQL: );
         });

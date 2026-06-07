@@ -1,0 +1,50 @@
+[
+    {
+        "id": 1,
+        "name": "Peitoral"
+    },
+    {
+        "id": 2,
+        "name": "Dorsal (Costas)"
+    },
+    {
+        "id": 3,
+        "name": "Quadríceps/Glúteos"
+    },
+    {
+        "id": 4,
+        "name": "Quadríceps"
+    },
+    {
+        "id": 5,
+        "name": "Posterior de Coxa"
+    },
+    {
+        "id": 6,
+        "name": "Glúteos"
+    },
+    {
+        "id": 7,
+        "name": "Panturrilha"
+    },
+    {
+        "id": 8,
+        "name": "Bíceps"
+    },
+    {
+        "id": 9,
+        "name": "Tríceps"
+    },
+    {
+        "id": 10,
+        "name": "Ombros (Deltoides)"
+    },
+    {
+        "id": 11,
+        "name": "Abdômen"
+    },
+    {
+        "id": 12,
+        "name": "Lomba"
+    }
+]

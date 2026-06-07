@@ -17,8 +17,8 @@ return new class extends Migration {
             // SQL: split VARCHAR(255) NOT NULL (Ex: 'A', 'B', 'Push', 'Pull')
             $table->string('split');
 
-            // SQL: suggested_day_of_week VARCHAR(255) NULL
-            $table->string('suggested_day_of_week')->nullable();
+            // SQL: day_week VARCHAR(255) NULL
+            $table->string('day_week')->nullable();
 
             // SQL: `created_at` timestamp NULL, `updated_at` timestamp NULL
             $table->timestamps();

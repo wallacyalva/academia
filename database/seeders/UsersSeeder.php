@@ -24,6 +24,10 @@ class UsersSeeder extends Seeder
                 "password" => bcrypt($item->password)
             ];
 
+            // O método create() monta e executa um INSERT adicionando automaticamente os timestamps.
+            //
+            // SQL: INSERT INTO muscles (name, email, password, created_at, updated_at)
+            //      VALUES (?, ?, ?, 'YYYY-MM-DD HH:MM:SS', 'YYYY-MM-DD HH:MM:SS');
             User::create($array);
         }
     }

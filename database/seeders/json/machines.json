@@ -1,0 +1,42 @@
+[
+    {
+        "id": 1,
+        "name": "Banco Supino Reto"
+    },
+    {
+        "id": 2,
+        "name": "Banco Supino Inclinado"
+    },
+    {
+        "id": 3,
+        "name": "Crossover (Polia)"
+    },
+    {
+        "id": 4,
+        "name": "Leg Press 45º"
+    },
+    {
+        "id": 5,
+        "name": "Cadeira Extensora"
+    },
+    {
+        "id": 6,
+        "name": "Cadeira Flexora"
+    },
+    {
+        "id": 7,
+        "name": "Máquina Voador (Peck Deck)"
+    },
+    {
+        "id": 8,
+        "name": "Puxador Costas (Pulldown)"
+    },
+    {
+        "id": 9,
+        "name": "Smith Machine (Barra Guiada)"
+    },
+    {
+        "id": 10,
+        "name": "Panturrilheira Sentada"
+    }
+]

@@ -1,0 +1,48 @@
+[
+    {
+        "name": "Supino Reto com Barra",
+        "muscle_id": 1,
+        "machine_id": 1
+    },
+    {
+        "name": "Voador Frontal",
+        "muscle_id": 1,
+        "machine_id": 7
+    },
+    {
+        "name": "Crucifixo com Halteres",
+        "muscle_id": 1
+    },
+    {
+        "name": "Puxada Frontal Aberta",
+        "muscle_id": 2,
+        "machine_id": 8
+    },
+    {
+        "name": "Remada Curvada com Barra",
+        "muscle_id": 2
+    },
+    {
+        "name": "Agachamento Livre",
+        "muscle_id": 3
+    },
+    {
+        "name": "Leg Press 45º",
+        "muscle_id": 4,
+        "machine_id": 4
+    },
+    {
+        "name": "Extensão de Pernas",
+        "muscle_id": 4,
+        "machine_id": 5
+    },
+    {
+        "name": "Tríceps Corda",
+        "muscle_id": 9,
+        "machine_id": 3
+    },
+    {
+        "name": "Rosca Direta com Halteres",
+        "muscle_id": 8
+    }
+]
