@@ -18,7 +18,10 @@ class DatabaseSeeder extends Seeder
             UsersSeeder::class,
             MuscleSeeder::class,
             MachineSeeder::class,
-            MovementSeeder::class
+            MovementSeeder::class,
+            WorkoutSeeder::class,
+            WorkoutDaySeeder::class,
+            ExerciseSeeder::class
         ]);
     }
 }

@@ -1,0 +1,17 @@
+[
+    {
+        "workout_id": 1,
+        "split": "A",
+        "day_week": "Segunda-feira"
+    },
+    {
+        "workout_id": 1,
+        "split": "B",
+        "day_week": "Quarta-feira"
+    },
+    {
+        "workout_id": 1,
+        "split": "C",
+        "day_week": "Sexta-feira"
+    }
+]

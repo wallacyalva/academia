@@ -41,7 +41,7 @@ class AuthController extends Controller
 
             return $this->respondWithToken($token, $user);
         } catch (JWTException $e) {
-            return response()->json(['message' => 'Unauthorized', 'error' => $e], 500);
+            return response()->json(['message' => 'Unauthorized', 'error' => $e->getMessage()], 500);
         }
     }
 

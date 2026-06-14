@@ -31,7 +31,7 @@ class Workout extends Model
      * Relacionamento: Uma ficha de treino global possui várias divisões de dias (1:N)
      * SQL: SELECT * FROM workout_days WHERE workout_id = $workout->id;
      */
-    public function days()
+    public function workoutDays()
     {
         return $this->hasMany(WorkoutDay::class, 'workout_id', 'id');
     }

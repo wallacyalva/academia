@@ -75,7 +75,6 @@ class HandlePaginationAction
                 $response->with($attrs);
             }
         }
-
         return $response;
 
     }

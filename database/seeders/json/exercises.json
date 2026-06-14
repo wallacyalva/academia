@@ -1,0 +1,56 @@
+[
+    {
+        "workout_day_id":  1,
+        "movement_id":     1,
+        "sets":            4,
+        "reps":            "10 a 12",
+        "weight":          30.00,
+        "rest_time":       90,
+        "order": 1
+    },
+    {
+        "workout_day_id":   1,
+        "movement_id":      2,
+        "sets":             3,
+        "reps":             "12",
+        "weight":           12.00,
+        "rest_time":        60,
+        "order":  2
+    },
+    {
+        "workout_day_id":  2,
+        "movement_id":     3,
+        "sets":            4,
+        "reps":            "8 a 10",
+        "weight":          40.00,
+        "rest_time":       120,
+        "order": 1
+    },
+    {
+        "workout_day_id":  2,
+        "movement_id":     4,
+        "sets":            4,
+        "reps":            "12",
+        "weight":          160.00,
+        "rest_time":       90,
+        "order": 2
+    },
+    {
+        "workout_day_id":  3,
+        "movement_id":     5,
+        "sets":            4,
+        "reps":            "10",
+        "weight":          45.00,
+        "rest_time":       90,
+        "order": 1
+    },
+    {
+        "workout_day_id":  3,
+        "movement_id":     6,
+        "sets":            3,
+        "reps":            "10 a 12",
+        "weight":          14.00,
+        "rest_time":       75,
+        "order": 2
+    }
+]
