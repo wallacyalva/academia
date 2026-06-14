@@ -23,8 +23,17 @@ class WorkoutStoreRequest extends FormRequest
     public function rules(): array
     {
         return [
-            'name'          => 'required|string',
-            'start'         => 'required|date'
+            'name'      => 'required|string|max:255',
+            'start'     => 'required|date',
+        ];
+    }
+
+    public function messages(): array
+    {
+        return [
+            'name.required' => 'O nome do programa de treino é obrigatório.',
+            'start.required'   => 'A data de início do plano de treino é obrigatória.',
+            'start.date'       => 'Insira uma data válida para o início do treino.'
         ];
     }
 }

@@ -23,9 +23,9 @@ class WorkoutUpdateRequest extends FormRequest
     public function rules(): array
     {
         return [
-            'name'          => 'sometimes|required|string',
-            'start'         => 'sometimes|required|date',
-            'active'         => 'sometimes|boolean'
+            'name' => 'sometimes|string|max:255',
+            'start'   => 'sometimes|date',
+            'active'    => 'sometimes|boolean'
         ];
     }
 }

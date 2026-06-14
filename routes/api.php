@@ -51,6 +51,13 @@ Route::prefix('/v1')->middleware('auth:api')->group(function () {
     // Operação: DELETE (SQL: DELETE FROM workouts WHERE id = ?;)
     Route::delete('/workouts/{id}', [WorkoutController::class, 'destroy']);
 
+    // workout-days (Dias de treino)
+    // Operação: READ (SQL: SELECT * FROM workout_days;)
+    Route::get('/workout-days', [WorkoutDayController::class, 'index']);
+
+    // Operação: READ (SQL: SELECT * FROM workout_days WHERE id = ?;)
+    Route::get('/workout-days/{id}', [WorkoutDayController::class, 'show']);
+
     // Requisição: POST /api/workout-days -> Cria uma nova divisão/dia de treino
     // Operação: CREATE (SQL: INSERT INTO workout_days ...)
     Route::post('/workout-days', [WorkoutDayController::class, 'store']);
@@ -62,6 +69,13 @@ Route::prefix('/v1')->middleware('auth:api')->group(function () {
     // Requisição: DELETE /api/workout-days/{id} -> Remove um dia específico da ficha
     // Operação: DELETE (SQL: DELETE FROM workout_days WHERE id = ?;)
     Route::delete('/workout-days/{id}', [WorkoutDayController::class, 'destroy']);
+
+    // exercises (Dias de treino)
+    // Operação: READ (SQL: SELECT * FROM exercises;)
+    Route::get('/exercises', [ExerciseController::class, 'index']);
+
+    // Operação: READ (SQL: SELECT * FROM exercises WHERE id = ?;)
+    Route::get('/exercises/{id}', [ExerciseController::class, 'show']);
 
     // Requisição: POST /api/exercises -> Adiciona um exercício ao dia de treino
     // Operação: CREATE (SQL: INSERT INTO exercises ...)

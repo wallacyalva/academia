@@ -2,15 +2,63 @@
 
 namespace App\Http\Controllers;
 
+use App\Http\Actions\HandlePaginationAction;
 use App\Http\Requests\ExerciseStoreRequest;
 use App\Http\Requests\ExerciseUpdateRequest;
+use App\Http\Requests\DefaultPaginationRequest;
 use App\Http\Utils\SanitizeUtil;
 use App\Models\Exercise;
 use App\Services\MensageService;
 use Illuminate\Support\Facades\DB;
+use Illuminate\Support\Facades\Auth;
 
 class ExerciseController extends Controller
 {
+    public function index(DefaultPaginationRequest $request, Exercise $exercise)
+    {
+        $item = (object) $request->validated();
+        $searchColumns = ['reps', 'weight'];
+        $response = HandlePaginationAction::execute($request, $exercise, $searchColumns);
+
+        $response = $response->with(['movement'])
+            ->whereHas('workoutDay.workout', function ($query) {
+                $query->where('user_id', Auth::id());
+            });
+
+        // SQL gerado usando subqueries:
+        // SELECT * FROM `exercises`
+        // WHERE EXISTS (
+        //     SELECT * FROM `workout_days`
+        //     INNER JOIN `workouts` ON `workout_days`.`workout_id` = `workouts`.`id`
+        //     WHERE `exercises`.`workout_day_id` = `workout_days`.`id`
+        //     AND `workouts`.`user_id` = ?
+        // ) LIMIT ? OFFSET ?;
+
+        $exercises = $response->paginate($item->limit ?? 10);
+
+        return MensageService::sucess("Exercícios listados com sucesso.", $exercises,true);
+    }
+
+    public function show(int $id)
+    {
+        $id = SanitizeUtil::sanitizeInt($id);
+
+        $exerciseDetails = Exercise::with(['movement'])
+            ->where('id', $id)
+            ->whereHas('workoutDay.workout', function ($query) {
+                $query->where('user_id', Auth::id());
+            })
+            ->first();
+
+        // SQL: SELECT * FROM `exercises` WHERE `id` = ? AND EXISTS (...INNER JOIN... WHERE user_id = ?) LIMIT 1;
+
+        if (!$exerciseDetails) {
+            return MensageService::error("Exercício não encontrado ou não pertence a você.", 404);
+        }
+
+        return MensageService::sucess("Detalhes do exercício.", $exerciseDetails);
+    }
+
     public function store(ExerciseStoreRequest $request)
     {
         try {
@@ -26,7 +74,7 @@ class ExerciseController extends Controller
             $description = "Exercício {$exercise->id} adicionado ao treino.";
             DB::commit();
 
-            return MensageService::sucess($description, $exercise, true);
+            return MensageService::sucess($description, $exercise);
         } catch (\Throwable $th) {
             DB::rollBack();
             return MensageService::throwable($th);

@@ -1,0 +1,1034 @@
+{
+  "info": {
+    "_postman_id": "a2657a43-3f83-4f21-9f72-c141569bab67",
+    "name": "academia",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
+    "_exporter_id": "33142326",
+    "_collection_link": "https://go.postman.co/collection/33142326-a2657a43-3f83-4f21-9f72-c141569bab67?source=collection_link"
+  },
+  "item": [
+    {
+      "name": "v1",
+      "item": [
+        {
+          "name": "muscles (musculo)",
+          "item": [
+            {
+              "name": "index",
+              "request": {
+                "method": "GET",
+                "header": [
+                  {
+                    "key": "Accept",
+                    "value": "application/json",
+                    "type": "text"
+                  },
+                  {
+                    "key": "Authorization",
+                    "value": "Bearer {{accessToken}}",
+                    "type": "text"
+                  }
+                ],
+                "url": {
+                  "raw": "{{API_URL_V1}}/muscles",
+                  "host": [
+                    "{{API_URL_V1}}"
+                  ],
+                  "path": [
+                    "muscles"
+                  ],
+                  "query": [
+                    {
+                      "key": "search",
+                      "value": "01",
+                      "disabled": true
+                    },
+                    {
+                      "key": "sort",
+                      "value": "code",
+                      "disabled": true
+                    },
+                    {
+                      "key": "direction",
+                      "value": "desc",
+                      "disabled": true
+                    },
+                    {
+                      "key": "attributes",
+                      "value": "id,code,title,breadcrumb",
+                      "disabled": true
+                    },
+                    {
+                      "key": "filters",
+                      "value": "code:=:01",
+                      "disabled": true
+                    }
+                  ]
+                }
+              },
+              "response": []
+            },
+            {
+              "name": "show",
+              "request": {
+                "method": "GET",
+                "header": [
+                  {
+                    "key": "Accept",
+                    "value": "application/json",
+                    "type": "text"
+                  },
+                  {
+                    "key": "Authorization",
+                    "value": "Bearer {{accessToken}}",
+                    "type": "text"
+                  }
+                ],
+                "url": {
+                  "raw": "{{API_URL_V1}}/muscles/1",
+                  "host": [
+                    "{{API_URL_V1}}"
+                  ],
+                  "path": [
+                    "muscles",
+                    "1"
+                  ]
+                }
+              },
+              "response": []
+            }
+          ]
+        },
+        {
+          "name": "machines (maquina)",
+          "item": [
+            {
+              "name": "index",
+              "request": {
+                "method": "GET",
+                "header": [
+                  {
+                    "key": "Accept",
+                    "value": "application/json",
+                    "type": "text"
+                  },
+                  {
+                    "key": "Authorization",
+                    "value": "Bearer {{accessToken}}",
+                    "type": "text"
+                  }
+                ],
+                "url": {
+                  "raw": "{{API_URL_V1}}/machines",
+                  "host": [
+                    "{{API_URL_V1}}"
+                  ],
+                  "path": [
+                    "machines"
+                  ]
+                }
+              },
+              "response": []
+            },
+            {
+              "name": "show",
+              "request": {
+                "method": "GET",
+                "header": [
+                  {
+                    "key": "Accept",
+                    "value": "application/json",
+                    "type": "text"
+                  },
+                  {
+                    "key": "Authorization",
+                    "value": "Bearer {{accessToken}}",
+                    "type": "text"
+                  }
+                ],
+                "url": {
+                  "raw": "{{API_URL_V1}}/machines/1",
+                  "host": [
+                    "{{API_URL_V1}}"
+                  ],
+                  "path": [
+                    "machines",
+                    "1"
+                  ]
+                }
+              },
+              "response": []
+            }
+          ]
+        },
+        {
+          "name": "workouts (treino)",
+          "item": [
+            {
+              "name": "index",
+              "request": {
+                "method": "GET",
+                "header": [
+                  {
+                    "key": "Accept",
+                    "value": "application/json",
+                    "type": "text"
+                  },
+                  {
+                    "key": "Authorization",
+                    "value": "Bearer {{accessToken}}",
+                    "type": "text"
+                  }
+                ],
+                "url": {
+                  "raw": "{{API_URL_V1}}/workouts",
+                  "host": [
+                    "{{API_URL_V1}}"
+                  ],
+                  "path": [
+                    "workouts"
+                  ]
+                }
+              },
+              "response": []
+            },
+            {
+              "name": "show",
+              "request": {
+                "method": "GET",
+                "header": [
+                  {
+                    "key": "Accept",
+                    "value": "application/json",
+                    "type": "text"
+                  },
+                  {
+                    "key": "Authorization",
+                    "value": "Bearer {{accessToken}}",
+                    "type": "text"
+                  }
+                ],
+                "url": {
+                  "raw": "{{API_URL_V1}}/workouts/1",
+                  "host": [
+                    "{{API_URL_V1}}"
+                  ],
+                  "path": [
+                    "workouts",
+                    "1"
+                  ]
+                }
+              },
+              "response": []
+            },
+            {
+              "name": "store",
+              "request": {
+                "method": "POST",
+                "header": [
+                  {
+                    "key": "Accept",
+                    "value": "application/json",
+                    "type": "text"
+                  },
+                  {
+                    "key": "Authorization",
+                    "value": "Bearer {{accessToken}}",
+                    "type": "text"
+                  }
+                ],
+                "body": {
+                  "mode": "raw",
+                  "raw": "{\r\n    \"name\": \"Hipertrofia Foco Pernas\",\r\n    \"start\": \"2026-06-08\"\r\n}",
+                  "options": {
+                    "raw": {
+                      "language": "json"
+                    }
+                  }
+                },
+                "url": {
+                  "raw": "{{API_URL_V1}}/workouts",
+                  "host": [
+                    "{{API_URL_V1}}"
+                  ],
+                  "path": [
+                    "workouts"
+                  ]
+                }
+              },
+              "response": []
+            },
+            {
+              "name": "update",
+              "request": {
+                "method": "PATCH",
+                "header": [
+                  {
+                    "key": "Accept",
+                    "value": "application/json",
+                    "type": "text"
+                  },
+                  {
+                    "key": "Authorization",
+                    "value": "Bearer {{accessToken}}",
+                    "type": "text"
+                  }
+                ],
+                "body": {
+                  "mode": "raw",
+                  "raw": "{\r\n    \"name\": \"Hipertrofia Foco Pernas\",\r\n    \"start\": \"2026-06-08\",\r\n    \"active\": 0\r\n}",
+                  "options": {
+                    "raw": {
+                      "language": "json"
+                    }
+                  }
+                },
+                "url": {
+                  "raw": "{{API_URL_V1}}/workouts/2",
+                  "host": [
+                    "{{API_URL_V1}}"
+                  ],
+                  "path": [
+                    "workouts",
+                    "2"
+                  ]
+                }
+              },
+              "response": []
+            },
+            {
+              "name": "destroy",
+              "request": {
+                "method": "DELETE",
+                "header": [
+                  {
+                    "key": "Accept",
+                    "value": "application/json",
+                    "type": "text"
+                  },
+                  {
+                    "key": "Authorization",
+                    "value": "Bearer {{accessToken}}",
+                    "type": "text"
+                  }
+                ],
+                "url": {
+                  "raw": "{{API_URL_V1}}/workouts/2",
+                  "host": [
+                    "{{API_URL_V1}}"
+                  ],
+                  "path": [
+                    "workouts",
+                    "2"
+                  ]
+                }
+              },
+              "response": []
+            }
+          ]
+        },
+        {
+          "name": "workout-days (dia de treino)",
+          "item": [
+            {
+              "name": "index",
+              "request": {
+                "method": "GET",
+                "header": [
+                  {
+                    "key": "Accept",
+                    "value": "application/json",
+                    "type": "text"
+                  },
+                  {
+                    "key": "Authorization",
+                    "value": "Bearer {{accessToken}}",
+                    "type": "text"
+                  }
+                ],
+                "url": {
+                  "raw": "{{API_URL_V1}}/workout-days",
+                  "host": [
+                    "{{API_URL_V1}}"
+                  ],
+                  "path": [
+                    "workout-days"
+                  ],
+                  "query": [
+                    {
+                      "key": "search",
+                      "value": "01",
+                      "disabled": true
+                    },
+                    {
+                      "key": "sort",
+                      "value": "code",
+                      "disabled": true
+                    },
+                    {
+                      "key": "direction",
+                      "value": "desc",
+                      "disabled": true
+                    },
+                    {
+                      "key": "attributes",
+                      "value": "id,code,title,breadcrumb",
+                      "disabled": true
+                    },
+                    {
+                      "key": "filters",
+                      "value": "code:=:01",
+                      "disabled": true
+                    }
+                  ]
+                }
+              },
+              "response": []
+            },
+            {
+              "name": "show",
+              "request": {
+                "method": "GET",
+                "header": [
+                  {
+                    "key": "Accept",
+                    "value": "application/json",
+                    "type": "text"
+                  },
+                  {
+                    "key": "Authorization",
+                    "value": "Bearer {{accessToken}}",
+                    "type": "text"
+                  }
+                ],
+                "url": {
+                  "raw": "{{API_URL_V1}}/workout-days/1",
+                  "host": [
+                    "{{API_URL_V1}}"
+                  ],
+                  "path": [
+                    "workout-days",
+                    "1"
+                  ]
+                }
+              },
+              "response": []
+            },
+            {
+              "name": "store",
+              "request": {
+                "method": "POST",
+                "header": [
+                  {
+                    "key": "Accept",
+                    "value": "application/json",
+                    "type": "text"
+                  },
+                  {
+                    "key": "Authorization",
+                    "value": "Bearer {{accessToken}}",
+                    "type": "text"
+                  }
+                ],
+                "body": {
+                  "mode": "raw",
+                  "raw": "{\r\n    \"workout_id\": 2, \r\n    \"split\": \"A\",\r\n    \"day_week\": \"Segunda-feira\"\r\n}",
+                  "options": {
+                    "raw": {
+                      "language": "json"
+                    }
+                  }
+                },
+                "url": {
+                  "raw": "{{API_URL_V1}}/workout-days",
+                  "host": [
+                    "{{API_URL_V1}}"
+                  ],
+                  "path": [
+                    "workout-days"
+                  ]
+                }
+              },
+              "response": []
+            },
+            {
+              "name": "update",
+              "request": {
+                "method": "PATCH",
+                "header": [
+                  {
+                    "key": "Accept",
+                    "value": "application/json",
+                    "type": "text"
+                  },
+                  {
+                    "key": "Authorization",
+                    "value": "Bearer {{accessToken}}",
+                    "type": "text"
+                  }
+                ],
+                "body": {
+                  "mode": "raw",
+                  "raw": "{\r\n    \"name\": \"Grupo API (Deletar) editado\",\r\n    \"description\": \"\",\r\n    \"active\": 1\r\n}",
+                  "options": {
+                    "raw": {
+                      "language": "json"
+                    }
+                  }
+                },
+                "url": {
+                  "raw": "{{API_URL_V1}}/workout-days/4",
+                  "host": [
+                    "{{API_URL_V1}}"
+                  ],
+                  "path": [
+                    "workout-days",
+                    "4"
+                  ]
+                }
+              },
+              "response": []
+            },
+            {
+              "name": "destroy",
+              "request": {
+                "method": "DELETE",
+                "header": [
+                  {
+                    "key": "Accept",
+                    "value": "application/json",
+                    "type": "text"
+                  },
+                  {
+                    "key": "Authorization",
+                    "value": "Bearer {{accessToken}}",
+                    "type": "text"
+                  }
+                ],
+                "url": {
+                  "raw": "{{API_URL_V1}}/workout-days/4",
+                  "host": [
+                    "{{API_URL_V1}}"
+                  ],
+                  "path": [
+                    "workout-days",
+                    "4"
+                  ]
+                }
+              },
+              "response": []
+            }
+          ]
+        },
+        {
+          "name": "movements (movimento)",
+          "item": [
+            {
+              "name": "index",
+              "request": {
+                "method": "GET",
+                "header": [
+                  {
+                    "key": "Accept",
+                    "value": "application/json",
+                    "type": "text"
+                  },
+                  {
+                    "key": "Authorization",
+                    "value": "Bearer {{accessToken}}",
+                    "type": "text"
+                  }
+                ],
+                "url": {
+                  "raw": "{{API_URL_V1}}/movements?filters=name:=:Supino Reto com Barra",
+                  "host": [
+                    "{{API_URL_V1}}"
+                  ],
+                  "path": [
+                    "movements"
+                  ],
+                  "query": [
+                    {
+                      "key": "filters",
+                      "value": "name:=:Supino Reto com Barra",
+                      "type": "text"
+                    }
+                  ]
+                }
+              },
+              "response": []
+            },
+            {
+              "name": "show",
+              "request": {
+                "method": "GET",
+                "header": [
+                  {
+                    "key": "Accept",
+                    "value": "application/json",
+                    "type": "text"
+                  },
+                  {
+                    "key": "Authorization",
+                    "value": "Bearer {{accessToken}}",
+                    "type": "text"
+                  }
+                ],
+                "url": {
+                  "raw": "{{API_URL_V1}}/movements/1",
+                  "host": [
+                    "{{API_URL_V1}}"
+                  ],
+                  "path": [
+                    "movements",
+                    "1"
+                  ]
+                }
+              },
+              "response": []
+            }
+          ]
+        },
+        {
+          "name": "exercises (exercicios)",
+          "item": [
+            {
+              "name": "index",
+              "request": {
+                "method": "GET",
+                "header": [
+                  {
+                    "key": "Accept",
+                    "value": "application/json",
+                    "type": "text"
+                  },
+                  {
+                    "key": "Authorization",
+                    "value": "Bearer {{accessToken}}",
+                    "type": "text"
+                  }
+                ],
+                "url": {
+                  "raw": "{{API_URL_V1}}/exercises",
+                  "host": [
+                    "{{API_URL_V1}}"
+                  ],
+                  "path": [
+                    "exercises"
+                  ],
+                  "query": [
+                    {
+                      "key": "search",
+                      "value": "01",
+                      "disabled": true
+                    },
+                    {
+                      "key": "sort",
+                      "value": "code",
+                      "disabled": true
+                    },
+                    {
+                      "key": "direction",
+                      "value": "desc",
+                      "disabled": true
+                    },
+                    {
+                      "key": "attributes",
+                      "value": "id,code,title,breadcrumb",
+                      "disabled": true
+                    },
+                    {
+                      "key": "filters",
+                      "value": "code:=:01",
+                      "disabled": true
+                    }
+                  ]
+                }
+              },
+              "response": []
+            },
+            {
+              "name": "show",
+              "request": {
+                "method": "GET",
+                "header": [
+                  {
+                    "key": "Accept",
+                    "value": "application/json",
+                    "type": "text"
+                  },
+                  {
+                    "key": "Authorization",
+                    "value": "Bearer {{accessToken}}",
+                    "type": "text"
+                  }
+                ],
+                "url": {
+                  "raw": "{{API_URL_V1}}/exercises/1",
+                  "host": [
+                    "{{API_URL_V1}}"
+                  ],
+                  "path": [
+                    "exercises",
+                    "1"
+                  ]
+                }
+              },
+              "response": []
+            },
+            {
+              "name": "store",
+              "request": {
+                "method": "POST",
+                "header": [
+                  {
+                    "key": "Accept",
+                    "value": "application/json",
+                    "type": "text"
+                  },
+                  {
+                    "key": "Authorization",
+                    "value": "Bearer {{accessToken}}",
+                    "type": "text"
+                  }
+                ],
+                "body": {
+                  "mode": "raw",
+                  "raw": "{\r\n    \"workout_day_id\": 1,\r\n    \"movement_id\": 1,\r\n    \"sets\": 3,\r\n    \"reps\": \"10\",\r\n    \"weight\": 23,\r\n    \"rest_time\": 60,\r\n    \"order\": 1\r\n}",
+                  "options": {
+                    "raw": {
+                      "language": "json"
+                    }
+                  }
+                },
+                "url": {
+                  "raw": "{{API_URL_V1}}/exercises",
+                  "host": [
+                    "{{API_URL_V1}}"
+                  ],
+                  "path": [
+                    "exercises"
+                  ]
+                }
+              },
+              "response": []
+            },
+            {
+              "name": "update",
+              "request": {
+                "method": "PATCH",
+                "header": [
+                  {
+                    "key": "Accept",
+                    "value": "application/json",
+                    "type": "text"
+                  },
+                  {
+                    "key": "Authorization",
+                    "value": "Bearer {{accessToken}}",
+                    "type": "text"
+                  }
+                ],
+                "body": {
+                  "mode": "raw",
+                  "raw": "{\r\n    \"workout_day_id\": 1,\r\n    \"movement_id\": 1,\r\n    \"sets\": 3,\r\n    \"reps\": \"12\",\r\n    \"weight\": 35.2,\r\n    \"rest_time\": 60,\r\n    \"order\": 1\r\n}",
+                  "options": {
+                    "raw": {
+                      "language": "json"
+                    }
+                  }
+                },
+                "url": {
+                  "raw": "{{API_URL_V1}}/exercises/7",
+                  "host": [
+                    "{{API_URL_V1}}"
+                  ],
+                  "path": [
+                    "exercises",
+                    "7"
+                  ]
+                }
+              },
+              "response": []
+            },
+            {
+              "name": "destroy",
+              "request": {
+                "method": "DELETE",
+                "header": [
+                  {
+                    "key": "Accept",
+                    "value": "application/json",
+                    "type": "text"
+                  },
+                  {
+                    "key": "Authorization",
+                    "value": "Bearer {{accessToken}}",
+                    "type": "text"
+                  }
+                ],
+                "url": {
+                  "raw": "{{API_URL_V1}}/exercises/7",
+                  "host": [
+                    "{{API_URL_V1}}"
+                  ],
+                  "path": [
+                    "exercises",
+                    "7"
+                  ]
+                }
+              },
+              "response": []
+            }
+          ]
+        },
+        {
+          "name": "me",
+          "request": {
+            "auth": {
+              "type": "bearer",
+              "bearer": [
+                {
+                  "key": "token",
+                  "value": "{{accessToken}}",
+                  "type": "string"
+                }
+              ]
+            },
+            "method": "POST",
+            "header": [
+              {
+                "key": "Authorization",
+                "value": "Bearer eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJodHRwOi8vMTI3LjAuMC4xOjgwMDAvYXBpL2xvZ2luIiwiaWF0IjoxNzQ0Mzk1NzMwLCJleHAiOjE3NDQzOTkzMzAsIm5iZiI6MTc0NDM5NTczMCwianRpIjoidDQzOHN3bklkWTlQTlF5ZSIsInN1YiI6IjMwNTE4OSIsInBydiI6IjMxYTM3N2ExNjA1NmE4YjZiMDRhMWNmYmYzZmY2OTE2ZmJlY2I0MmEifQ.PsddFojJn9fNPl66STudjAuDjCbb6M8X3kMXEeet_EU",
+                "type": "text"
+              },
+              {
+                "key": "Accept",
+                "value": "application/json",
+                "type": "text"
+              }
+            ],
+            "url": {
+              "raw": "{{API_URL_V1}}/me",
+              "host": [
+                "{{API_URL_V1}}"
+              ],
+              "path": [
+                "me"
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "refresh",
+          "request": {
+            "auth": {
+              "type": "bearer",
+              "bearer": [
+                {
+                  "key": "token",
+                  "value": "{{accessToken}}",
+                  "type": "string"
+                }
+              ]
+            },
+            "method": "POST",
+            "header": [
+              {
+                "key": "Authorization",
+                "value": "Bearer eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJodHRwOi8vMTI3LjAuMC4xOjgwMDAvYXBpL2xvZ2luIiwiaWF0IjoxNzQzNzcxNDU0LCJleHAiOjE3NDM3NzUwNTQsIm5iZiI6MTc0Mzc3MTQ1NCwianRpIjoiSG5kOURyTUROSU5QNHdsZiIsInN1YiI6IjMwNTE4OSIsInBydiI6IjMxYTM3N2ExNjA1NmE4YjZiMDRhMWNmYmYzZmY2OTE2ZmJlY2I0MmEifQ.FzvONxyiiSfi14CTwS-FryH3kRaJn3lMVcvEFyv42pE",
+                "type": "text"
+              },
+              {
+                "key": "Accept",
+                "value": "application/json",
+                "type": "text"
+              }
+            ],
+            "url": {
+              "raw": "{{API_URL_V1}}/refresh",
+              "host": [
+                "{{API_URL_V1}}"
+              ],
+              "path": [
+                "refresh"
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "logout",
+          "request": {
+            "auth": {
+              "type": "bearer",
+              "bearer": [
+                {
+                  "key": "token",
+                  "value": "{{accessToken}}",
+                  "type": "string"
+                }
+              ]
+            },
+            "method": "POST",
+            "header": [
+              {
+                "key": "Authorization",
+                "value": "Bearer eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJodHRwOi8vMTI3LjAuMC4xOjgwMDAvYXBpL2xvZ2luIiwiaWF0IjoxNzQzNzczMDkwLCJleHAiOjE3NDM3NzY2OTAsIm5iZiI6MTc0Mzc3MzA5MCwianRpIjoic1BUV0RlekljQmJDaTdLOCIsInN1YiI6IjMwNTE4OSIsInBydiI6IjMxYTM3N2ExNjA1NmE4YjZiMDRhMWNmYmYzZmY2OTE2ZmJlY2I0MmEifQ.GDXdyxdh1Z0XoH7HsQjGldsYAFfCegSQsdlqs_t6yNY",
+                "type": "text"
+              },
+              {
+                "key": "Accept",
+                "value": "application/json",
+                "type": "text"
+              }
+            ],
+            "url": {
+              "raw": "{{API_URL_V1}}/logout",
+              "host": [
+                "{{API_URL_V1}}"
+              ],
+              "path": [
+                "logout"
+              ],
+              "query": [
+                {
+                  "key": "Authorization",
+                  "value": "",
+                  "disabled": true
+                }
+              ]
+            }
+          },
+          "response": []
+        }
+      ],
+      "event": [
+        {
+          "listen": "prerequest",
+          "script": {
+            "type": "text/javascript",
+            "packages": {},
+            "requests": {},
+            "exec": [
+              "const requestUrl = pm.variables.replaceIn(pm.request.url.toString());\r",
+              " \r",
+              "const loginUrl = pm.variables.replaceIn('{{API_URL}}{{AUTH_LOGIN_ENDPOINT}}');\r",
+              "const refreshUrl = pm.variables.replaceIn('{{API_URL_V1}}{{AUTH_REFRESH_ENDPOINT}}');\r",
+              " \r",
+              "const skipUrls = [loginUrl, refreshUrl];\r",
+              " \r",
+              "if (requestUrl === loginUrl){\r",
+              "    return;\r",
+              "};\r",
+              " \r",
+              "let credentials\r",
+              "credentials = {\r",
+              "    password: '{{USER_PASSWORD}}',\r",
+              "    email: '{{USER_LOGIN}}',\r",
+              "}\r",
+              " \r",
+              "credentials = pm.variables.replaceIn(JSON.stringify(credentials))\r",
+              "\r",
+              "console.log(credentials)\r",
+              " \r",
+              "const getTokenRequest = {\r",
+              "  url: loginUrl,\r",
+              "  method: 'POST', header: {\r",
+              "    'Content-Type': 'application/json',\r",
+              "  },\r",
+              "  body: { mode: 'raw', raw: credentials }\r",
+              "}\r",
+              "\r",
+              "pm.sendRequest(getTokenRequest, (err, response) => {\r",
+              "    const { accessToken, tokenType, expiresIn } = response.json()\r",
+              " \r",
+              "    pm.variables.set('accessToken', accessToken);\r",
+              "    pm.variables.set('token', accessToken);\r",
+              "   \r",
+              "    if (requestUrl === refreshUrl ){\r",
+              "        pm.variables.set('accessToken', accessToken)\r",
+              "        pm.variables.set('token', accessToken)\r",
+              "    }\r",
+              "});"
+            ]
+          }
+        },
+        {
+          "listen": "test",
+          "script": {
+            "type": "text/javascript",
+            "packages": {},
+            "requests": {},
+            "exec": [
+              ""
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "name": "auth",
+      "item": [
+        {
+          "name": "login",
+          "request": {
+            "method": "POST",
+            "header": [
+              {
+                "key": "Accept",
+                "value": "application/json",
+                "type": "text"
+              }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "{\r\n    \"email\": \"wallacyalvarenga@univali.br\",\r\n    \"password\": \"123456\"\r\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            },
+            "url": {
+              "raw": "{{API_URL}}/auth/login",
+              "host": [
+                "{{API_URL}}"
+              ],
+              "path": [
+                "auth",
+                "login"
+              ],
+              "query": [
+                {
+                  "key": "",
+                  "value": null,
+                  "disabled": true
+                }
+              ]
+            }
+          },
+          "response": []
+        }
+      ]
+    }
+  ],
+  "variable": [
+    {
+      "key": "username",
+      "value": "456811d5498367d354d77b69a9245bdd",
+      "type": "default"
+    },
+    {
+      "key": "url",
+      "value": "http://127.0.0.1:8000/api/",
+      "type": "default"
+    },
+    {
+      "key": "password",
+      "value": "x9b5d6f11a%ascbt*h6",
+      "type": "default"
+    }
+  ]
+}
